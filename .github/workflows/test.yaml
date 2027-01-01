@@ -2,7 +2,11 @@ on:
   workflow_dispatch
 
 jobs:
+  reuse-main:
+    uses: stafel/testflow/.github/workflows/hello.yaml@main
+    with:
+      name: "main - stafel"
   reuse-sha:
     uses: stafel/testflow/.github/workflows/hello.yaml@a3ea0952569d9d03e8a330b6c95fbbd9a8690eda
     with:
-      name: "stafel"
+      name: "sha - stafel"
