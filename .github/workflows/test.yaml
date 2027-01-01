@@ -21,3 +21,13 @@ jobs:
       - uses: stafel/testflow/action-js-hello@e6550c6dc25df4c5f487148803904d0594ae63ac
         with:
           name-to-greet: "stafel"
+
+  action-composite-main:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: stafel/testflow/action-composite-hello
+        with:
+          name-to-greet: "stafel"
+
+      - run: echo "Greeting time is: ${{ steps.ach.outputs.time }}"
