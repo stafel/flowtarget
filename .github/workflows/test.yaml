@@ -6,7 +6,18 @@ jobs:
     uses: stafel/testflow/.github/workflows/hello.yaml@main
     with:
       name: "main - stafel"
+
   reuse-sha:
     uses: stafel/testflow/.github/workflows/hello.yaml@a3ea0952569d9d03e8a330b6c95fbbd9a8690eda
     with:
       name: "sha - stafel"
+
+  action-sha:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/setup-node@v7
+
+      - uses: stafel/testflow/action-js-hello@e6550c6dc25df4c5f487148803904d0594ae63ac
+        with:
+          name-to-greet: "stafel"
