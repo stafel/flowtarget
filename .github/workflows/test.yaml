@@ -4,3 +4,5 @@ on:
 jobs:
   reuse-sha:
     uses: stafel/testflow/.github/workflows/hello.yaml@a3ea0952569d9d03e8a330b6c95fbbd9a8690eda
+    with:
+      name: "stafel"
