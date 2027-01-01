@@ -26,8 +26,7 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - id: ach
-        uses: stafel/testflow/action-composite-hello@main
+      - uses: stafel/testflow/action-composite-hello@main
         with:
           name-to-greet: "stafel"
 
